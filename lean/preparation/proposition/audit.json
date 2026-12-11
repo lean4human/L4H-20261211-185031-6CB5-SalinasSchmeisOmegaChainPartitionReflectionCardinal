@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty carrier fails the empty-set and Infinity axioms. Countable and externally nonstandard models are eligible when they satisfy the internal axioms.",
+      "clause": "zfc-model",
+      "conclusion": "The model condition makes the cardinal, order and partition predicates statements of first-order set theory evaluated inside the given structure.",
+      "definitions": "The least family closed under atomic equality, atomic membership, negation, conjunction and existential quantification gives exactly the interpretations of first-order formulas.",
+      "dependencies": "First-order completeness and the downward Löwenheim–Skolem theorem yield a countable model of ZFC together with any first-order sentence satisfiable with it.",
+      "hypotheses": "The model hypothesis supplies the set axioms, including Infinity, Foundation, the two first-order schemas and an internal choice function for each family of nonempty sets.",
+      "nonvacuity": "A model need not have externally well-founded membership. The target quantifies over all models satisfying the displayed axioms, using their own internal sets.",
+      "quantifiers": "Each candidate structure consists of a carrier and a binary membership relation. Separation and Replacement range over formula interpretations and assignments of parameters.",
+      "scope_and_credit": "The author assumes Choice in the conventions on printed page two. Model validity expresses the ZFC reading of the first interrogative on page thirteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty carrier passes these universal checks vacuously. A nonempty order in which some point lacks a strictly larger point fails the no-maximal-element hypothesis.",
+      "clause": "set-poset-without-maximal",
+      "conclusion": "These checks restrict the reflection implication to set-sized partial orders without maximal elements and select subsets having that property in the inherited order.",
+      "definitions": "An order pair is represented by the membership relation of an internal set of ordered pairs. The axioms impose reflexivity, antisymmetry and transitivity on the carrier.",
+      "dependencies": "Pairing codes ordered pairs. Restricting the represented relation to carrier pairs gives the internal order relation and its inherited restrictions.",
+      "hypotheses": "Strict increase consists of a related element in the carrier distinct from the original element. The same condition is required within each tested subset.",
+      "nonvacuity": "The usual order on internal omega supplies a nonempty eligible order. The linear sum in the author's Example Two dot Four supplies an eligible order with no partition.",
+      "quantifiers": "The partial-order axioms quantify over elements of the internal set. Each of its elements is quantified again in the condition requiring a strictly greater element.",
+      "scope_and_credit": "This is the convention on printed page two and the no-maximal-element hypothesis in the statement of Question Two dot Thirty.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty partition covers the empty carrier. On a nonempty carrier a partition contains a part, and every part is nonempty because omega is nonempty.",
+      "clause": "partition-into-omega-chains",
+      "conclusion": "Unique part membership provides both coverage and disjointness, and the order biconditional forces every part to have order type omega.",
+      "definitions": "A part is a subset with an order isomorphism from omega to its inherited order. The biconditional compares equality or membership of indices with the represented order.",
+      "dependencies": "The internal omega is the least nonzero limit ordinal. Separation can restrict the graph witness to the displayed domain and codomain.",
+      "hypotheses": "The isomorphism test uses only indices in omega and points in the part. The graph relation is restricted to those product coordinates by the bijection checks.",
+      "nonvacuity": "The singleton family whose sole part is the internal usual order on omega satisfies the partition predicate for that order.",
+      "quantifiers": "There exists a family of parts. Each point belongs to exactly one part, and every part admits a bijection from the model's omega.",
+      "scope_and_credit": "The definition of an omega chain is on printed page two, and the coverage by disjoint chains is explicit in Question Two dot Three on page three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the cardinal bound is zero, no subposet is strictly smaller than the bound. For every positive cardinal bound, the empty subposet qualifies and has a partition.",
+      "clause": "empty-poset-and-partition",
+      "conclusion": "The empty poset admits the empty partition. It is compatible with the reflection condition as a whole poset and as a subposet.",
+      "definitions": "The model's empty set can serve as the carrier and separately as the family of parts, making all required point and part checks vacuous.",
+      "dependencies": "The empty set axiom supplies the internal empty carrier, the empty order relation and the empty family for the partition predicate.",
+      "hypotheses": "With the empty carrier, the order axioms and strictly larger element condition have no points to test, and the relation can be the empty set.",
+      "nonvacuity": "Including the empty carrier adds an automatically satisfied instance of the implication and preserves the nonempty instances in the author's question.",
+      "quantifiers": "The no-maximal-element condition and the requirements on coverage and parts are universal over their respective carriers.",
+      "scope_and_credit": "The conventions specify a set carrier on printed page two. The frozen statement makes the vacuous empty instance explicit in both languages.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All subsets are eligible for testing when they meet the displayed conditions, including the whole carrier when its cardinality is strictly smaller.",
+      "clause": "uniform-reflection-implication",
+      "conclusion": "From the partitions of all eligible subsets, the implication concludes that the whole poset admits the same kind of partition.",
+      "definitions": "The subposet inherits the whole relation. Its cardinality is strictly below the bound when it is bijective to an ordinal that belongs to the bound.",
+      "dependencies": "Internal comparison by a bijection to a smaller ordinal agrees with strict cardinal inequality. The same represented order is used on each subset.",
+      "hypotheses": "A whole poset must have no maximal element, and the premise concerns every subset that itself has no maximal element and is strictly below the bound in size.",
+      "nonvacuity": "Example Two dot Four and Theorem Two dot Five exhibit failure below the second uncountable cardinal. The paper leaves the existence of a uniform bound open.",
+      "quantifiers": "One model-internal cardinal is fixed for the universal quantifiers over the carrier and relation of the whole poset and over all subsets of that carrier.",
+      "scope_and_credit": "This is the definition preceding the first interrogative of Question Two dot Thirty, using the author's strict comparison and inherited-order convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Internally, any reflecting cardinal bounds a set of smaller reflecting candidates, including itself, from which the ordinal order selects a least one.",
+      "clause": "least-uniform-cardinal",
+      "conclusion": "The selected cardinal is least and applies to every eligible set-sized poset in that model. Its uniqueness follows from the order on cardinals.",
+      "definitions": "Internal cardinals are initial ordinals. The candidate must itself be a cardinal and satisfy the uniform reflection condition before minimality is tested.",
+      "dependencies": "The formula uses the model's ordinal order and the first-order definition of reflection. Separation and ordinal well-order justify leastness once some bound is found.",
+      "hypotheses": "The comparison quantifier covers every smaller cardinal in the model. Excluding each such cardinal establishes leastness among all reflecting cardinals.",
+      "nonvacuity": "A reflecting bound must strictly exceed the cardinality aleph one of the counterexample in the author's Example Two dot Four.",
+      "quantifiers": "A cardinal must satisfy reflection, and every strictly smaller internal cardinal is quantified when excluding smaller reflecting bounds.",
+      "scope_and_credit": "The symbol with the subscript P and the request for the least bound come from Question Two dot Thirty on printed page thirteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Under the negation each candidate bound has an internal counterexample with no maximal element, a partition of every eligible small subposet, and no partition of the whole.",
+      "clause": "existence-in-every-zfc-model",
+      "conclusion": "The affirmative answer asserts existence in every ZFC model. Its classical negation supplies a ZFC model in which every internal cardinal fails the reflection condition.",
+      "definitions": "The model's omega is characterized as its least nonzero limit ordinal. The second existential chooses an internal cardinal satisfying the previously defined leastness predicate.",
+      "dependencies": "Existence of some reflecting cardinal and existence of a least one agree internally by Separation and ordinal well-order. The only Lean import is Mathlib.",
+      "hypotheses": "Each structure has to satisfy the ZFC axioms. The poset, subposet and partition assumptions are internal to that model and to its reflection implication.",
+      "nonvacuity": "The paper's size aleph one example rules out every bound below aleph two. Settling the statement requires a uniform bound in every model or a model with failure at every bound.",
+      "quantifiers": "The metatheoretic universal quantifier ranges over ZFC models. Inside each model there exist its omega and a least reflecting cardinal for all eligible posets.",
+      "scope_and_credit": "This clause is the first interrogative posed by Remi Salinas Schmeis. The next sentence asks for the separate relative-consistency result about aleph two.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "aca1accbd32b61cf102cd2c1aebb35558ddb23baebcd27c2a5f2c5af7ebc7749",
+  "repository": "lean4human/L4H-20261211-185031-6CB5-SalinasSchmeisOmegaChainPartitionReflectionCardinal",
+  "reviewer_operation": "site-review-CZzsnesuKAQAC2p1wS8DUuTlCn-QbvYXM0y6k54b1Fo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The author’s first interrogative is recorded with the preceding definition on printed page thirteen. The order convention and inherited omega order are accounted for, as are coverage and disjointness, strict size comparison, the hypotheses on the whole order and its subsets, the direction of the implication and leastness. The frozen English and Chinese statements both ask for one model-internal bound per ZFC model. Their question is precisely the existence interrogative, whose negation gives a ZFC model with a counterexample for every internal candidate bound. The later possible-value interrogative has its own frozen problem.",
+  "source_digest": "6b9c273cec8a4a2bd12446946edf8e4ae0cd6469f47c8930e92fd90dbd64d9cc",
+  "target_id": "proposition"
+}
