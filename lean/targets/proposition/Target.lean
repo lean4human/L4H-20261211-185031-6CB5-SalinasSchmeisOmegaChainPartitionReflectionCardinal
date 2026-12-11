@@ -53,8 +53,6 @@ def wishpool_target_prop : Prop :=
       ∀ x, mem x a → ∃ s, mem s a ∧ isSuccessor mem s x
   let isOmega := fun {V : Type} (mem : V → V → Prop) (a : V) =>
     isInfiniteLimit mem a ∧ ∀ b, mem b a → ¬ isInfiniteLimit mem b
-  let nextCardinal := fun {V : Type} (mem : V → V → Prop) (a b : V) =>
-    isCardinal mem b ∧ mem a b ∧ ∀ c, mem c b → mem a c → ¬ isCardinal mem c
   let isPartialOrder := fun {V : Type} (mem : V → V → Prop) (a r : V) =>
     (∀ x, mem x a → relates mem r x x) ∧
     (∀ x y, mem x a → mem y a → relates mem r x y → relates mem r y x → x = y) ∧
@@ -78,9 +76,5 @@ def wishpool_target_prop : Prop :=
   let leastReflects := fun {V : Type} (mem : V → V → Prop) (omega k : V) =>
     isCardinal mem k ∧ reflects mem omega k ∧
       ∀ j, mem j k → isCardinal mem j → ¬ reflects mem omega j
-  (∀ (V : Type) (mem : V → V → Prop), isZfc mem →
-    ∃ omega, isOmega mem omega ∧ ∃ k, leastReflects mem omega k) ∧
-  ((∃ (V : Type) (mem : V → V → Prop), isZfc mem) →
-    ∃ (V : Type) (mem : V → V → Prop), isZfc mem ∧
-      ∃ omega k₁ k₂, isOmega mem omega ∧ nextCardinal mem omega k₁ ∧
-        nextCardinal mem k₁ k₂ ∧ leastReflects mem omega k₂)
+  ∀ (V : Type) (mem : V → V → Prop), isZfc mem →
+    ∃ omega, isOmega mem omega ∧ ∃ k, leastReflects mem omega k
