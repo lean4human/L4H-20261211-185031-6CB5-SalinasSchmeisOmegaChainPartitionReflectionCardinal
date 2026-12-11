@@ -14,28 +14,28 @@
       "kind": "open-question",
       "reading": {
         "en": {
-          "statement": "Call a subset of a partially ordered set an $\\omega$-chain if its inherited order is isomorphic to the usual order on $\\omega$. A partition into $\\omega$-chains covers the entire poset by pairwise disjoint $\\omega$-chains.\n\nFor a cardinal $\\kappa$, let $R(\\kappa)$ be the following property. For every poset $P$ with no maximal element, if every subposet $S\\subseteq P$ with the inherited order, no maximal element of its own, and $|S|<\\kappa$ admits a partition into $\\omega$-chains, then $P$ admits such a partition. Write $\\kappa_P$ for the least cardinal satisfying $R$, if there is one. The same cardinal must work for every $P$.\n\n1. Must $\\kappa_P$ exist in ZFC?\n2. In particular, is $\\kappa_P=\\aleph_2$ possible? In the consistency sense used here, if ZFC is consistent, is it consistent with ZFC that this equality holds?",
-          "title": "Reflection cardinal for partitions into omega chains",
-          "value": "The question asks whether the ability to partition into omega chains for every sufficiently small subposet with no maximal element determines the existence of such a partition for the whole poset. It also asks how small the least uniform bound can consistently be."
+          "statement": "An $\\omega$-chain is a subset whose inherited order is isomorphic to the usual order on $\\omega$. A partition into $\\omega$-chains covers the entire poset by pairwise disjoint $\\omega$-chains.\n\nFor a cardinal $\\kappa$, let $R(\\kappa)$ mean that the following holds for every set-sized poset $P$ with no maximal element. If every subset $S\\subseteq P$ with $|S|<\\kappa$ that has no maximal element in its inherited order admits a partition into $\\omega$-chains in that order, then $P$ admits such a partition. Write $\\kappa_P$ for the least cardinal satisfying $R(\\kappa)$, if such a cardinal exists. The same cardinal serves as the bound for all $P$.\n\nMust $\\kappa_P$ exist in every model of ZFC?",
+          "title": "Existence of the least reflection cardinal for omega-chain partitions",
+          "value": "The question asks whether ZFC guarantees a single least cardinal bound for inferring a partition of a poset into omega chains from the corresponding partitions of its sufficiently small subposets without maximal elements."
         },
         "zh": {
-          "statement": "偏序集的一个子集称为 $\\omega$ 链，如果它的继承序与 $\\omega$ 的通常顺序同构。划分为 $\\omega$ 链是指用两两不交的 $\\omega$ 链覆盖整个偏序集。\n\n对基数 $\\kappa$，令 $R(\\kappa)$ 表示以下性质。对每个无极大元的偏序集 $P$，如果 $P$ 的每个子偏序集 $S\\subseteq P$ 在取继承序后自身无极大元且满足 $|S|<\\kappa$ 时均能划分为 $\\omega$ 链，那么 $P$ 也能划分为 $\\omega$ 链。若满足 $R$ 的基数存在，记其中最小者为 $\\kappa_P$。同一个基数须适用于所有 $P$。\n\n1. 在带选择公理的策梅洛–弗兰克尔集合论中，$\\kappa_P$ 是否必然存在？\n2. 特别地，$\\kappa_P=\\aleph_2$ 是否可能？这里沿用一致性意义，即若带选择公理的策梅洛–弗兰克尔集合论一致，加入这个等式后是否依然一致？",
-          "title": "欧米伽链划分的反射基数",
-          "value": "本题考察每个充分小且无极大元的子偏序集都能划分为欧米伽链时，整个偏序集的同类划分是否随之存在。它还询问最小统一界能否在一致的集合论中取到第二个不可数基数。"
+          "statement": "若偏序集的一个子集在继承序下与 $\\omega$ 的通常顺序同构，就称它为一条 $\\omega$ 链。划分为 $\\omega$ 链是指用两两不交的 $\\omega$ 链覆盖整个偏序集。\n\n给定基数 $\\kappa$，令 $R(\\kappa)$ 表示以下性质对每个无极大元的底集为集合的偏序集 $P$ 成立。如果 $P$ 的每个满足 $|S|<\\kappa$ 且在继承序下无极大元的子集 $S\\subseteq P$ 都能按该继承序划分为 $\\omega$ 链，那么 $P$ 也能划分为 $\\omega$ 链。若存在满足 $R(\\kappa)$ 的基数，记其中最小者为 $\\kappa_P$。所有 $P$ 共用同一个基数界。\n\n每个 ZFC 模型中是否都存在这样的最小基数 $\\kappa_P$？",
+          "title": "欧米伽链划分的最小反射基数是否存在",
+          "value": "本题询问带选择公理的集合论是否保证一个最小统一基数界，使得每个充分小且无极大元的子偏序集都能划分为欧米伽链时，整个偏序集也能如此划分。"
         }
       },
       "source": {
         "authors": [
           "Remi Salinas Schmeis"
         ],
-        "locator": "Question Two dot Thirty on printed page thirteen, with the introduction on page one and the conventions on page two of the first arXiv version.",
+        "locator": "Question Two dot Thirty, first interrogative, on printed page thirteen of the first arXiv version.",
         "path": "README.md",
-        "prior_credit": "Remi Salinas Schmeis posed both questions. The author credits Galvin's conjecture on partitions into countably many chains as motivation and cites Stevo Todorcevic's Combinatorial Dichotomies in Set Theory.",
-        "revision": "2b64177195726b8200ca2c639a5bf0f09958eead",
-        "sha256": "08b553af2bea60fd255ce4cf73def87d0612d3c6715b2d77a06d9269d06b556c"
+        "prior_credit": "Remi Salinas Schmeis posed the existence question and followed it with the relative-consistency question about the second uncountable cardinal. The paper credits Galvin's conjecture on countably many chains as motivation and cites Stevo Todorcevic's Combinatorial Dichotomies in Set Theory.",
+        "revision": "e0321933a6609ff92c09ea5ed46a83467d7bdc5a",
+        "sha256": "6b9c273cec8a4a2bd12446946edf8e4ae0cd6469f47c8930e92fd90dbd64d9cc"
       },
       "state": "preparing",
-      "target_digest": "f06a56a5a8b162124c5d7a1b565b26c4ac6adbb038b776bddb3d7d336f37078f"
+      "target_digest": "0893afcb383df44a2800a613a1c03cc946a496ae786ceb1f539d88abc0e0b167"
     }
   }
 }
